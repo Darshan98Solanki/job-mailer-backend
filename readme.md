@@ -1,7 +1,3 @@
-// ============================================
-// README.md
-// ============================================
-
 # Recruiter Email API
 
 Backend API for sending emails to recruiters via SendGrid, Mailgun, or SMTP.
