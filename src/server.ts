@@ -17,6 +17,7 @@ app.use(cors({
   origin: '*',
   credentials: true
 }));
+app.set("trust proxy", 1);
 
 // Rate limiting: 100 requests per 15 minutes per IP
 const limiter = rateLimit({
